@@ -1,0 +1,10 @@
+name: qr-algorithm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.5
+  - scipy=1.18
+  - pandas=3.0
+  - matplotlib=3.11
+  - tabulate=0.10
